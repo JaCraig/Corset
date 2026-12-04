@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="6.0.1"></a>
+## [6.0.1](https://www.github.com/JaCraig/Corset/releases/tag/v6.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([d0220f3](https://www.github.com/JaCraig/Corset/commit/d0220f3fbe3291b9293e4c25a367be5c1a5bf92e))
+
+### Other
+
+* Merge pull request #376 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([5198798](https://www.github.com/JaCraig/Corset/commit/5198798b5ef2ec53142cf60dd4da45310f5464fd))
+* Change Dependabot workflow trigger to pull_request ([cc698a6](https://www.github.com/JaCraig/Corset/commit/cc698a6cc158c2e6cc7e19ce5898fe74694a2cd2))
+
 <a name="6.0.0"></a>
 ## [6.0.0](https://www.github.com/JaCraig/Corset/releases/tag/v6.0.0) (2026-11-12)
 
